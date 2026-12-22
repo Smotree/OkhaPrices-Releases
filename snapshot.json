@@ -1,1 +1,36 @@
-{"format":"okha-prices-v1","city":"Оха","exportedAt":0,"products":[],"stores":[],"prices":[]}
+{
+  "format": "okha-prices-v1",
+  "city": "Оха",
+  "exportedAt": 1797962885559,
+  "products": [
+    {
+      "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
+      "name": "Обед бомжа",
+      "categoryGroup": "Рыба и морепродукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1797938385270
+    }
+  ],
+  "stores": [
+    {
+      "uuid": "9eef3105-6257-399b-a04e-545bbcada834",
+      "name": "Эфа",
+      "address": "",
+      "updatedAt": 1797938385270
+    }
+  ],
+  "prices": [
+    {
+      "uuid": "bd21107d-063f-4086-8b54-40350ef1e4e5",
+      "productUuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
+      "storeUuid": "9eef3105-6257-399b-a04e-545bbcada834",
+      "rawPrice": 25,
+      "quantity": 100,
+      "unit": "G",
+      "updatedAt": 1797938385270,
+      "note": ""
+    }
+  ]
+}
