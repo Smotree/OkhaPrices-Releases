@@ -1,0 +1,71 @@
+name: Sync OkhaPrices City Snapshot
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch snapshot from Google Apps Script bridge
+        env:
+          BRIDGE_URL: https://script.google.com/macros/s/AKfycbytoCvm3gBVBVf4rMa2ryEg8PzzhvuBc8wxxVs67mh9psWzNpQeAiVVM5BNcfthT3zk/exec?action=snapshot
+        run: |
+          set -e
+          curl -fsSL --retry 2 --max-time 25 "$BRIDGE_URL" -o /tmp/candidate.json
+          python3 - <<'PY'
+          import json, sys, shutil
+          with open('/tmp/candidate.json', 'r', encoding='utf-8') as f:
+              data = json.load(f)
+          if data.get('format') != 'okha-prices-v1' or not isinstance(data.get('prices'), list):
+              print('Bridge has not returned okha-prices-v1 snapshot yet; keeping current snapshot.json')
+              sys.exit(0)
+          # Normalize pretty JSON without changing exportedAt when contents are identical
+          new_core = {
+              'format': data['format'],
+              'city': data.get('city', 'Оха'),
+              'products': data.get('products', []),
+              'stores': data.get('stores', []),
+              'prices': data.get('prices', []),
+          }
+          try:
+              with open('snapshot.json', 'r', encoding='utf-8') as f:
+                  old = json.load(f)
+              old_core = {
+                  'format': old.get('format'),
+                  'city': old.get('city', 'Оха'),
+                  'products': old.get('products', []),
+                  'stores': old.get('stores', []),
+                  'prices': old.get('prices', []),
+              }
+          except Exception:
+              old_core = None
+          if new_core == old_core:
+              print('No price changes detected; snapshot.json unchanged')
+              sys.exit(0)
+          out = {'format': data['format'], 'city': data.get('city', 'Оха'), 'exportedAt': data.get('exportedAt', 0),
+                 'products': data.get('products', []), 'stores': data.get('stores', []), 'prices': data.get('prices', [])}
+          with open('snapshot.json', 'w', encoding='utf-8') as f:
+              json.dump(out, f, ensure_ascii=False, indent=2)
+          print(f'Updated snapshot.json: {len(out["products"])} products, {len(out["stores"])} stores, {len(out["prices"])} prices')
+          PY
+
+      - name: Commit updated snapshot.json if changed
+        run: |
+          if git diff --quiet snapshot.json; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshot.json
+          git commit -m "Обновление общей базы цен Охи (автосинк)"
+          git push
