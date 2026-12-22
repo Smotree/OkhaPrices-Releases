@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1797962885559,
+  "exportedAt": 1797980830443,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -11,6 +11,15 @@
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
       "updatedAt": 1797938385270
+    },
+    {
+      "uuid": "efa0c97b-4020-4d9e-ada3-45d0f7dc377a",
+      "name": "Помидор",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1797976496563
     }
   ],
   "stores": [
@@ -19,6 +28,18 @@
       "name": "Эфа",
       "address": "",
       "updatedAt": 1797938385270
+    },
+    {
+      "uuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "name": "Семейный",
+      "address": "",
+      "updatedAt": 1797976496563
+    },
+    {
+      "uuid": "e029e93a-45ed-4d5d-a8cd-4ca1e62fc2bc",
+      "name": "Пионер",
+      "address": "",
+      "updatedAt": 1797976743139
     }
   ],
   "prices": [
@@ -30,6 +51,26 @@
       "quantity": 100,
       "unit": "G",
       "updatedAt": 1797938385270,
+      "note": ""
+    },
+    {
+      "uuid": "4eab19f5-c2b4-4767-9225-31b45dca7103",
+      "productUuid": "efa0c97b-4020-4d9e-ada3-45d0f7dc377a",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 495,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1797976496563,
+      "note": ""
+    },
+    {
+      "uuid": "0d8741dd-3f79-4b62-b92f-9d77d58f3285",
+      "productUuid": "efa0c97b-4020-4d9e-ada3-45d0f7dc377a",
+      "storeUuid": "e029e93a-45ed-4d5d-a8cd-4ca1e62fc2bc",
+      "rawPrice": 280,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1797976743139,
       "note": ""
     }
   ]
