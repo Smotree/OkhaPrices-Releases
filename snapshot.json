@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1797980830443,
+  "exportedAt": 1798022429713,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -20,6 +20,33 @@
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
       "updatedAt": 1797976496563
+    },
+    {
+      "uuid": "f4b5f910-6d89-470b-85b1-0ddaa474fcb6",
+      "name": "Печенье FORSITE шоколадно-сливочный вкус",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798010916354
+    },
+    {
+      "uuid": "a55d7130-966c-4e96-983b-e4655ae3ff68",
+      "name": "Лапша Чиз Рамен Доширак",
+      "categoryGroup": "Лапша и быстрая еда",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 100,
+      "canonicalLabel": "100 г",
+      "updatedAt": 1798011251192
+    },
+    {
+      "uuid": "2e7a547c-797f-43b3-a6a5-1d6e4dbaf752",
+      "name": "Макаронны Роллтон Перья",
+      "categoryGroup": "Лапша и быстрая еда",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 100,
+      "canonicalLabel": "100 г",
+      "updatedAt": 1798011361282
     }
   ],
   "stores": [
@@ -40,6 +67,12 @@
       "name": "Пионер",
       "address": "",
       "updatedAt": 1797976743139
+    },
+    {
+      "uuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "name": "Пятница",
+      "address": "",
+      "updatedAt": 1798010916354
     }
   ],
   "prices": [
@@ -71,6 +104,36 @@
       "quantity": 1,
       "unit": "KG",
       "updatedAt": 1797976743139,
+      "note": ""
+    },
+    {
+      "uuid": "0c843513-5f78-4864-b5b2-e450a0f08cb7",
+      "productUuid": "f4b5f910-6d89-470b-85b1-0ddaa474fcb6",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 97.85,
+      "quantity": 220,
+      "unit": "G",
+      "updatedAt": 1798010916354,
+      "note": ""
+    },
+    {
+      "uuid": "09208963-fe8e-4a62-ad75-061615455918",
+      "productUuid": "a55d7130-966c-4e96-983b-e4655ae3ff68",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 81.7,
+      "quantity": 110,
+      "unit": "G",
+      "updatedAt": 1798011251192,
+      "note": ""
+    },
+    {
+      "uuid": "224662d3-f5f2-41dc-93a6-88b22f9e9e63",
+      "productUuid": "2e7a547c-797f-43b3-a6a5-1d6e4dbaf752",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 86.45,
+      "quantity": 400,
+      "unit": "G",
+      "updatedAt": 1798011361282,
       "note": ""
     }
   ]
