@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798022429713,
+  "exportedAt": 1798104528940,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -47,6 +47,60 @@
       "canonicalAmount": 100,
       "canonicalLabel": "100 г",
       "updatedAt": 1798011361282
+    },
+    {
+      "uuid": "f2027b70-8b24-461c-83b9-bd5e57c90a84",
+      "name": "Печенье OREO",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798092748120
+    },
+    {
+      "uuid": "d46c3def-3bee-4740-9c49-f473fdb0fbf8",
+      "name": "Сыр Плавленный VIOLETTE шоколадный",
+      "categoryGroup": "Молочка",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798094788187
+    },
+    {
+      "uuid": "b4045ea7-7d23-46dc-852e-0a54f7eef8f5",
+      "name": "Горчица Махеевъ Русская",
+      "categoryGroup": "Другое",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798095238573
+    },
+    {
+      "uuid": "94ef9a5d-aa62-409b-9fb1-2c27000c9abf",
+      "name": "Дезодорант твердый Old Spice TIGERCLAW",
+      "categoryGroup": "Другое",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798094989054
+    },
+    {
+      "uuid": "0bad4484-8102-4178-8a49-ef6870bc081f",
+      "name": "Гречка Увелка",
+      "categoryGroup": "Крупы и бакалея",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798095058052
+    },
+    {
+      "uuid": "5103bd87-ed9b-4eb5-ad96-324dc9a55da9",
+      "name": "Грибы ассорти Золотая Долина",
+      "categoryGroup": "Другое",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798095189437
     }
   ],
   "stores": [
@@ -73,6 +127,12 @@
       "name": "Пятница",
       "address": "",
       "updatedAt": 1798010916354
+    },
+    {
+      "uuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "name": "КБ",
+      "address": "",
+      "updatedAt": 1798092748120
     }
   ],
   "prices": [
@@ -134,6 +194,66 @@
       "quantity": 400,
       "unit": "G",
       "updatedAt": 1798011361282,
+      "note": ""
+    },
+    {
+      "uuid": "1db6a883-981f-4fbb-8a44-65259c9d3db5",
+      "productUuid": "f2027b70-8b24-461c-83b9-bd5e57c90a84",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 72.99,
+      "quantity": 76,
+      "unit": "G",
+      "updatedAt": 1798092748120,
+      "note": ""
+    },
+    {
+      "uuid": "2925977a-7bfc-4fbf-92b1-f16f51773624",
+      "productUuid": "d46c3def-3bee-4740-9c49-f473fdb0fbf8",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 157,
+      "quantity": 140,
+      "unit": "G",
+      "updatedAt": 1798094788187,
+      "note": ""
+    },
+    {
+      "uuid": "22efff23-0640-4d53-b2d5-5c185b67b895",
+      "productUuid": "b4045ea7-7d23-46dc-852e-0a54f7eef8f5",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 55.1,
+      "quantity": 140,
+      "unit": "G",
+      "updatedAt": 1798095238573,
+      "note": ""
+    },
+    {
+      "uuid": "df00cee9-8512-4951-a300-2ea01e6c5b08",
+      "productUuid": "94ef9a5d-aa62-409b-9fb1-2c27000c9abf",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 548.15,
+      "quantity": 50,
+      "unit": "ML",
+      "updatedAt": 1798094989054,
+      "note": ""
+    },
+    {
+      "uuid": "ef930a77-ce00-4c9e-b834-2c17996dc774",
+      "productUuid": "0bad4484-8102-4178-8a49-ef6870bc081f",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 169.1,
+      "quantity": 800,
+      "unit": "G",
+      "updatedAt": 1798095058052,
+      "note": ""
+    },
+    {
+      "uuid": "31af6c22-8d98-486a-9fb0-b79a6c6f775f",
+      "productUuid": "5103bd87-ed9b-4eb5-ad96-324dc9a55da9",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 209.95,
+      "quantity": 410,
+      "unit": "G",
+      "updatedAt": 1798095189437,
       "note": ""
     }
   ]
