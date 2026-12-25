@@ -15,20 +15,44 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch snapshot from Google Apps Script bridge
+      - name: Fetch snapshot and mirror product photos
         env:
-          BRIDGE_URL: https://script.google.com/macros/s/AKfycbytoCvm3gBVBVf4rMa2ryEg8PzzhvuBc8wxxVs67mh9psWzNpQeAiVVM5BNcfthT3zk/exec?action=snapshot
+          BRIDGE_BASE: https://script.google.com/macros/s/AKfycbytoCvm3gBVBVf4rMa2ryEg8PzzhvuBc8wxxVs67mh9psWzNpQeAiVVM5BNcfthT3zk/exec
         run: |
           set -e
-          curl -fsSL --retry 2 --max-time 25 "$BRIDGE_URL" -o /tmp/candidate.json
+          curl -fsSL --retry 2 --max-time 25 "${BRIDGE_BASE}?action=snapshot" -o /tmp/candidate.json
           python3 - <<'PY'
-          import json, sys, shutil
+          import base64, json, os, sys, urllib.request, urllib.parse
+
+          bridge = os.environ['BRIDGE_BASE']
           with open('/tmp/candidate.json', 'r', encoding='utf-8') as f:
               data = json.load(f)
           if data.get('format') != 'okha-prices-v1' or not isinstance(data.get('prices'), list):
               print('Bridge has not returned okha-prices-v1 snapshot yet; keeping current snapshot.json')
               sys.exit(0)
-          # Normalize pretty JSON without changing exportedAt when contents are identical
+
+          os.makedirs('photos', exist_ok=True)
+          photos_updated = 0
+          for p in data.get('products', []):
+              key = str(p.get('photoKey') or '').strip()
+              if not key:
+                  continue
+              target = os.path.join('photos', f'{key}.jpg')
+              if os.path.exists(target) and os.path.getsize(target) > 0:
+                  continue
+              try:
+                  url = f"{bridge}?action=photo&key={urllib.parse.quote(key)}"
+                  with urllib.request.urlopen(url, timeout=20) as resp:
+                      payload = json.loads(resp.read().decode('utf-8'))
+                  if payload.get('ok') and payload.get('base64'):
+                      raw = base64.b64decode(payload['base64'])
+                      if len(raw) > 100:
+                          with open(target, 'wb') as out:
+                              out.write(raw)
+                          photos_updated += 1
+              except Exception as ex:
+                  print(f'Photo {key} skipped: {ex}')
+
           new_core = {
               'format': data['format'],
               'city': data.get('city', 'Оха'),
@@ -48,24 +72,34 @@ jobs:
               }
           except Exception:
               old_core = None
-          if new_core == old_core:
-              print('No price changes detected; snapshot.json unchanged')
-              sys.exit(0)
-          out = {'format': data['format'], 'city': data.get('city', 'Оха'), 'exportedAt': data.get('exportedAt', 0),
-                 'products': data.get('products', []), 'stores': data.get('stores', []), 'prices': data.get('prices', [])}
-          with open('snapshot.json', 'w', encoding='utf-8') as f:
-              json.dump(out, f, ensure_ascii=False, indent=2)
-          print(f'Updated snapshot.json: {len(out["products"])} products, {len(out["stores"])} stores, {len(out["prices"])} prices')
+
+          if new_core != old_core:
+              out = {
+                  'format': data['format'],
+                  'city': data.get('city', 'Оха'),
+                  'exportedAt': data.get('exportedAt', 0),
+                  'products': data.get('products', []),
+                  'stores': data.get('stores', []),
+                  'prices': data.get('prices', []),
+              }
+              with open('snapshot.json', 'w', encoding='utf-8') as f:
+                  json.dump(out, f, ensure_ascii=False, indent=2)
+              print(f'Updated snapshot.json: {len(out["products"])} products, {len(out["stores"])} stores, {len(out["prices"])} prices, +{photos_updated} photos')
+          else:
+              print(f'snapshot.json unchanged; +{photos_updated} photos')
           PY
 
-      - name: Commit updated snapshot.json if changed
+      - name: Commit updated snapshot and photos if changed
         run: |
-          if git diff --quiet snapshot.json; then
+          if [ -d photos ]; then
+            git add photos
+          fi
+          git add snapshot.json
+          if git diff --cached --quiet; then
             echo "Nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add snapshot.json
-          git commit -m "Обновление общей базы цен Охи (автосинк)"
+          git commit -m "Обновление общей базы цен и фото Охи (автосинк)"
           git push
