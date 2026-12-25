@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798104528940,
+  "exportedAt": 1798216561999,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -101,6 +101,132 @@
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
       "updatedAt": 1798095189437
+    },
+    {
+      "uuid": "1a1454ec-19f3-4e2b-aa12-5c8e30d84b63",
+      "name": "Филе куриное Приосколье",
+      "categoryGroup": "Мясо и птица",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798189556142
+    },
+    {
+      "uuid": "a728a43b-3670-4e5f-8bd4-dc9e7f515dcc",
+      "name": "Мороженое",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798190055649
+    },
+    {
+      "uuid": "bc33b135-781b-401d-a19c-a49b69b5f31f",
+      "name": "Мороженое GOO GOO CLUSTER",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798190168733
+    },
+    {
+      "uuid": "205f1429-f89f-49d3-b663-18a5ca05c41a",
+      "name": "Молоко Сахалинское",
+      "categoryGroup": "Молочка",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798190311075
+    },
+    {
+      "uuid": "ed14287f-787a-4e2d-9b0b-601c7a943991",
+      "name": "Сосиски Мясной Ряд",
+      "categoryGroup": "Мясо и птица",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798190565216
+    },
+    {
+      "uuid": "1605258b-69d5-4fc7-81dc-31361f69f08f",
+      "name": "Лапша Отоки Чиз Рамен со вкусом сыра Чеддер и Маскарпоне",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 100,
+      "canonicalLabel": "100 г",
+      "updatedAt": 1798190738267
+    },
+    {
+      "uuid": "3446ab55-3f39-4d9d-8329-15960456619a",
+      "name": "Лапша Отоки Джин Рамен неострая",
+      "categoryGroup": "Лапша и быстрая еда",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 100,
+      "canonicalLabel": "100 г",
+      "updatedAt": 1798190809696
+    },
+    {
+      "uuid": "5633f6b8-6a0f-4b73-9bb7-6dd2d0af7b5d",
+      "name": "Ликер Ягермайстер",
+      "categoryGroup": "Другое",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798191372620
+    },
+    {
+      "uuid": "802cc14f-b2d6-4f3c-8b72-dae7f076b1d1",
+      "name": "Чипсы Lay's Рифленные Сметана и Лук",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798191495785
+    },
+    {
+      "uuid": "c856d939-fb4a-4ff5-bb48-ecc8b288ac33",
+      "name": "Гренки Брускетти Томат с Зеленью",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798191599884
+    },
+    {
+      "uuid": "11de20bf-cca8-4394-99c3-220b9c8e07c2",
+      "name": "Чипсы Lay's Бекон",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798191663193
+    },
+    {
+      "uuid": "d99958ba-ac4e-486f-a6e3-7a2fc48969a3",
+      "name": "Сушенный Кальмар Стружка Чистое Море",
+      "categoryGroup": "Рыба и морепродукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798191770577
+    },
+    {
+      "uuid": "f41a98ec-3a38-472e-a3e5-b92e47a2726a",
+      "name": "Гренки Старый Мельник Красная Рыбка Гриль",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798191869785
+    },
+    {
+      "uuid": "4fcb179d-6481-4e32-8524-625abf2426a2",
+      "name": "Гренки Старый Мельник Шашлычок с Дымком",
+      "categoryGroup": "Сладкое и снеки",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798191918008
     }
   ],
   "stores": [
@@ -254,6 +380,146 @@
       "quantity": 410,
       "unit": "G",
       "updatedAt": 1798095189437,
+      "note": ""
+    },
+    {
+      "uuid": "a70e64f6-d8e5-4523-b725-71fc299704d5",
+      "productUuid": "1a1454ec-19f3-4e2b-aa12-5c8e30d84b63",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 727.7,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798189556142,
+      "note": ""
+    },
+    {
+      "uuid": "9a842e8b-2470-4620-a197-8f82d58c84f3",
+      "productUuid": "a728a43b-3670-4e5f-8bd4-dc9e7f515dcc",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 487.35,
+      "quantity": 660,
+      "unit": "ML",
+      "updatedAt": 1798190055649,
+      "note": ""
+    },
+    {
+      "uuid": "385021d0-add5-4316-b9b4-1b0f00f8780a",
+      "productUuid": "bc33b135-781b-401d-a19c-a49b69b5f31f",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 487.35,
+      "quantity": 660,
+      "unit": "ML",
+      "updatedAt": 1798190168733,
+      "note": ""
+    },
+    {
+      "uuid": "48898a1c-137a-4a43-b446-7d9d931c249c",
+      "productUuid": "205f1429-f89f-49d3-b663-18a5ca05c41a",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 158,
+      "quantity": 1400,
+      "unit": "ML",
+      "updatedAt": 1798190311075,
+      "note": ""
+    },
+    {
+      "uuid": "d80ff326-874c-4772-ae8f-0c5bd16e8768",
+      "productUuid": "ed14287f-787a-4e2d-9b0b-601c7a943991",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 235.6,
+      "quantity": 600,
+      "unit": "G",
+      "updatedAt": 1798190565216,
+      "note": ""
+    },
+    {
+      "uuid": "1e05d605-d1b9-4e7a-a76d-2d4e6a34e42e",
+      "productUuid": "1605258b-69d5-4fc7-81dc-31361f69f08f",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 130.15,
+      "quantity": 110,
+      "unit": "G",
+      "updatedAt": 1798190738267,
+      "note": ""
+    },
+    {
+      "uuid": "8770940e-dd8f-49ad-9d92-f2dc13ab8230",
+      "productUuid": "3446ab55-3f39-4d9d-8329-15960456619a",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 94,
+      "quantity": 120,
+      "unit": "G",
+      "updatedAt": 1798190809696,
+      "note": ""
+    },
+    {
+      "uuid": "fb60328c-80fb-4840-87eb-018bf68a4e93",
+      "productUuid": "5633f6b8-6a0f-4b73-9bb7-6dd2d0af7b5d",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 2099.99,
+      "quantity": 700,
+      "unit": "ML",
+      "updatedAt": 1798191372620,
+      "note": ""
+    },
+    {
+      "uuid": "0c57f5e8-fe7b-4cd0-a90c-53ef1a123450",
+      "productUuid": "802cc14f-b2d6-4f3c-8b72-dae7f076b1d1",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 239.99,
+      "quantity": 170,
+      "unit": "G",
+      "updatedAt": 1798191495785,
+      "note": ""
+    },
+    {
+      "uuid": "c8185058-1fb1-49aa-b789-47ae9db075c7",
+      "productUuid": "c856d939-fb4a-4ff5-bb48-ecc8b288ac33",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 72.99,
+      "quantity": 100,
+      "unit": "G",
+      "updatedAt": 1798191599884,
+      "note": ""
+    },
+    {
+      "uuid": "d4409ef9-88ca-4950-a442-eb1f9e3e83a8",
+      "productUuid": "11de20bf-cca8-4394-99c3-220b9c8e07c2",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 144.99,
+      "quantity": 90,
+      "unit": "G",
+      "updatedAt": 1798191663193,
+      "note": ""
+    },
+    {
+      "uuid": "c3daab42-1502-4208-8721-2381045e4c3a",
+      "productUuid": "d99958ba-ac4e-486f-a6e3-7a2fc48969a3",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 96.99,
+      "quantity": 40,
+      "unit": "G",
+      "updatedAt": 1798191770577,
+      "note": ""
+    },
+    {
+      "uuid": "dfafbbdf-da55-448b-8ecc-3d6030a0eab7",
+      "productUuid": "f41a98ec-3a38-472e-a3e5-b92e47a2726a",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 44.99,
+      "quantity": 50,
+      "unit": "G",
+      "updatedAt": 1798191869785,
+      "note": ""
+    },
+    {
+      "uuid": "75bd8ee7-977e-4317-9e51-709b0317bdea",
+      "productUuid": "4fcb179d-6481-4e32-8524-625abf2426a2",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 44.99,
+      "quantity": 50,
+      "unit": "G",
+      "updatedAt": 1798191918008,
       "note": ""
     }
   ]
