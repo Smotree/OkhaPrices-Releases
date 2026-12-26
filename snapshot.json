@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798216561999,
+  "exportedAt": 1798260299381,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -73,7 +73,10 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
-      "updatedAt": 1798095238573
+      "updatedAt": 1798095238573,
+      "photoKey": "f11e2f7f8dd9_1798257320990",
+      "photoUpdatedAt": 1798257320990,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/f11e2f7f8dd9_1798257320990.jpg"
     },
     {
       "uuid": "94ef9a5d-aa62-409b-9fb1-2c27000c9abf",
@@ -82,7 +85,10 @@
       "measureType": "VOLUME",
       "canonicalAmount": 1000,
       "canonicalLabel": "л",
-      "updatedAt": 1798094989054
+      "updatedAt": 1798094989054,
+      "photoKey": "2b37918ea787_1798257348319",
+      "photoUpdatedAt": 1798257348319,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/2b37918ea787_1798257348319.jpg"
     },
     {
       "uuid": "0bad4484-8102-4178-8a49-ef6870bc081f",
@@ -100,7 +106,10 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
-      "updatedAt": 1798095189437
+      "updatedAt": 1798095189437,
+      "photoKey": "b0e816b01c56_1798257342756",
+      "photoUpdatedAt": 1798257342756,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/b0e816b01c56_1798257342756.jpg"
     },
     {
       "uuid": "1a1454ec-19f3-4e2b-aa12-5c8e30d84b63",
@@ -154,7 +163,10 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 100,
       "canonicalLabel": "100 г",
-      "updatedAt": 1798190738267
+      "updatedAt": 1798190738267,
+      "photoKey": "f99f7b6ef041_1798257358403",
+      "photoUpdatedAt": 1798257358403,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/f99f7b6ef041_1798257358403.jpg"
     },
     {
       "uuid": "3446ab55-3f39-4d9d-8329-15960456619a",
@@ -163,7 +175,13 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 100,
       "canonicalLabel": "100 г",
-      "updatedAt": 1798190809696
+      "updatedAt": 1798190809696,
+      "photoKey": "b253ae72c576_1798257353530",
+      "photoUpdatedAt": 1798257353530,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/b253ae72c576_1798257353530.jpg",
+      "proteinG": 10,
+      "fatG": 13,
+      "carbsG": 65
     },
     {
       "uuid": "5633f6b8-6a0f-4b73-9bb7-6dd2d0af7b5d",
@@ -190,7 +208,10 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
-      "updatedAt": 1798191599884
+      "updatedAt": 1798191599884,
+      "photoKey": "d1b4601ec92a_1798257326851",
+      "photoUpdatedAt": 1798257326851,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/d1b4601ec92a_1798257326851.jpg"
     },
     {
       "uuid": "11de20bf-cca8-4394-99c3-220b9c8e07c2",
@@ -217,7 +238,10 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
-      "updatedAt": 1798191869785
+      "updatedAt": 1798191869785,
+      "photoKey": "444923ff28cc_1798257332017",
+      "photoUpdatedAt": 1798257332017,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/444923ff28cc_1798257332017.jpg"
     },
     {
       "uuid": "4fcb179d-6481-4e32-8524-625abf2426a2",
@@ -226,7 +250,35 @@
       "measureType": "WEIGHT",
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
-      "updatedAt": 1798191918008
+      "updatedAt": 1798191918008,
+      "photoKey": "73020bcec7e2_1798257336987",
+      "photoUpdatedAt": 1798257336987,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/73020bcec7e2_1798257336987.jpg"
+    },
+    {
+      "uuid": "3f858959-cd6e-430f-b053-21ba7ad32744",
+      "name": "Энергетик VOLT Виноград Гуава",
+      "categoryGroup": "Другое",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798247151976,
+      "carbsG": 4.5
+    },
+    {
+      "uuid": "042ab6a2-c62c-48e9-9f1c-4d7a9bf0a5f3",
+      "name": "Выпечка слойка Кленовая",
+      "categoryGroup": "Хлеб и выпечка",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798247239232,
+      "photoKey": "7c79592a8719_1798247239232",
+      "photoUpdatedAt": 1798247239232,
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/7c79592a8719_1798247239232.jpg",
+      "proteinG": 5,
+      "fatG": 20,
+      "carbsG": 40
     }
   ],
   "stores": [
@@ -520,6 +572,26 @@
       "quantity": 50,
       "unit": "G",
       "updatedAt": 1798191918008,
+      "note": ""
+    },
+    {
+      "uuid": "3f579b53-3fdd-4e09-886e-657654114edb",
+      "productUuid": "3f858959-cd6e-430f-b053-21ba7ad32744",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 108,
+      "quantity": 450,
+      "unit": "ML",
+      "updatedAt": 1798247151976,
+      "note": ""
+    },
+    {
+      "uuid": "7e7b25c4-2f4c-407e-975e-abb114a072c5",
+      "productUuid": "042ab6a2-c62c-48e9-9f1c-4d7a9bf0a5f3",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 160,
+      "quantity": 90,
+      "unit": "G",
+      "updatedAt": 1798247239232,
       "note": ""
     }
   ]
