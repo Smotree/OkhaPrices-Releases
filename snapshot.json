@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798338144681,
+  "exportedAt": 1798362901950,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -294,6 +294,27 @@
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
       "updatedAt": 1798338050623
+    },
+    {
+      "uuid": "660f37ae-fdf1-47e6-9d41-3a76c3dfe4f4",
+      "name": "Яблоко зимнее КНР",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798340852703,
+      "proteinG": 0.3,
+      "fatG": 0.2,
+      "carbsG": 13.8
+    },
+    {
+      "uuid": "22151b0c-07b1-4501-b1a7-fa16fca9042d",
+      "name": "Выпечка пирожок с капустой",
+      "categoryGroup": "Хлеб и выпечка",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798352576965
     }
   ],
   "stores": [
@@ -326,6 +347,12 @@
       "name": "КБ",
       "address": "",
       "updatedAt": 1798092748120
+    },
+    {
+      "uuid": "5e1e174b-2c1c-4ff2-9b8a-ef5b5cd21894",
+      "name": "Добропек",
+      "address": "",
+      "updatedAt": 1798352576965
     }
   ],
   "prices": [
@@ -617,6 +644,26 @@
       "quantity": 1,
       "unit": "KG",
       "updatedAt": 1798338050623,
+      "note": ""
+    },
+    {
+      "uuid": "7da337cd-d824-4665-a8b2-49a55c67515b",
+      "productUuid": "660f37ae-fdf1-47e6-9d41-3a76c3dfe4f4",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 267,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798340852703,
+      "note": ""
+    },
+    {
+      "uuid": "b1a8b6c2-8af7-4f80-b14d-bccc42d6934c",
+      "productUuid": "22151b0c-07b1-4501-b1a7-fa16fca9042d",
+      "storeUuid": "5e1e174b-2c1c-4ff2-9b8a-ef5b5cd21894",
+      "rawPrice": 100,
+      "quantity": 135,
+      "unit": "G",
+      "updatedAt": 1798352576965,
       "note": ""
     }
   ]
