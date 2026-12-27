@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798260299381,
+  "exportedAt": 1798338144681,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -145,7 +145,10 @@
       "measureType": "VOLUME",
       "canonicalAmount": 1000,
       "canonicalLabel": "л",
-      "updatedAt": 1798190311075
+      "updatedAt": 1798190311075,
+      "proteinG": 3,
+      "fatG": 2.5,
+      "carbsG": 4.7
     },
     {
       "uuid": "ed14287f-787a-4e2d-9b0b-601c7a943991",
@@ -166,7 +169,10 @@
       "updatedAt": 1798190738267,
       "photoKey": "f99f7b6ef041_1798257358403",
       "photoUpdatedAt": 1798257358403,
-      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/f99f7b6ef041_1798257358403.jpg"
+      "photoUrl": "https://raw.githubusercontent.com/Smotree/OkhaPrices-Releases/main/photos/f99f7b6ef041_1798257358403.jpg",
+      "proteinG": 7.5,
+      "fatG": 15,
+      "carbsG": 68
     },
     {
       "uuid": "3446ab55-3f39-4d9d-8329-15960456619a",
@@ -279,6 +285,15 @@
       "proteinG": 5,
       "fatG": 20,
       "carbsG": 40
+    },
+    {
+      "uuid": "36733686-e32e-46e7-b7ff-2b72465943bb",
+      "name": "Бананы",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798338050623
     }
   ],
   "stores": [
@@ -592,6 +607,16 @@
       "quantity": 90,
       "unit": "G",
       "updatedAt": 1798247239232,
+      "note": ""
+    },
+    {
+      "uuid": "34e5ad69-c048-4fbd-b616-9631a415cb9a",
+      "productUuid": "36733686-e32e-46e7-b7ff-2b72465943bb",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 368,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798338050623,
       "note": ""
     }
   ]
