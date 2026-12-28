@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798418361076,
+  "exportedAt": 1798442832083,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -372,6 +372,18 @@
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
       "updatedAt": 1798417571638
+    },
+    {
+      "uuid": "0e8b0729-35fd-4ad5-bef3-97ff0f5754b1",
+      "name": "Сметана Утро Родины",
+      "categoryGroup": "Молочка",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798425468480,
+      "proteinG": 2.9,
+      "fatG": 15,
+      "carbsG": 4.8
     }
   ],
   "stores": [
@@ -849,6 +861,16 @@
       "quantity": 1,
       "unit": "KG",
       "updatedAt": 1798417924376,
+      "note": ""
+    },
+    {
+      "uuid": "13e35e25-fa15-490a-8ea5-9fd9e32553b9",
+      "productUuid": "0e8b0729-35fd-4ad5-bef3-97ff0f5754b1",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 213,
+      "quantity": 380,
+      "unit": "G",
+      "updatedAt": 1798425468480,
       "note": ""
     }
   ]
