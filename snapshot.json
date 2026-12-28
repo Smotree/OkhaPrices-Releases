@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798362901950,
+  "exportedAt": 1798418361076,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -315,6 +315,63 @@
       "canonicalAmount": 1000,
       "canonicalLabel": "кг",
       "updatedAt": 1798352576965
+    },
+    {
+      "uuid": "ad65aac3-7567-4fce-af19-172a001d5605",
+      "name": "Огурец тепличный",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798412652885
+    },
+    {
+      "uuid": "1eb3240f-5ea7-43fc-b27b-090aa8ea1523",
+      "name": "Лук репчатый",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798412682099
+    },
+    {
+      "uuid": "25bf6ced-965e-4d9a-88f6-65377cd39b36",
+      "name": "Морковь КНР",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798412716317
+    },
+    {
+      "uuid": "7f9c5d59-4517-4e04-9d4d-26088894de21",
+      "name": "Мандарины маленькие",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798417472586
+    },
+    {
+      "uuid": "e73dfaab-df6b-45fa-b032-26d3f3cfe7f0",
+      "name": "Мандарин КНР",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798417501192,
+      "proteinG": 0.8,
+      "fatG": 0.3,
+      "carbsG": 13.3
+    },
+    {
+      "uuid": "608d5138-a804-4172-85bc-d53b836dd6dc",
+      "name": "Мандарины медовые",
+      "categoryGroup": "Овощи и фрукты",
+      "measureType": "WEIGHT",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "кг",
+      "updatedAt": 1798417571638
     }
   ],
   "stores": [
@@ -353,6 +410,24 @@
       "name": "Добропек",
       "address": "",
       "updatedAt": 1798352576965
+    },
+    {
+      "uuid": "5a811c41-cb10-4261-874d-bf961b7f5f52",
+      "name": "Строй маркет",
+      "address": "",
+      "updatedAt": 1798417472586
+    },
+    {
+      "uuid": "1bf99130-26f4-41fb-bab4-d444ec528914",
+      "name": "Сахалиночка",
+      "address": "",
+      "updatedAt": 1798417763080
+    },
+    {
+      "uuid": "228385b7-ad09-47d4-b88d-b0f30c489733",
+      "name": "Первый",
+      "address": "",
+      "updatedAt": 1798417859268
     }
   ],
   "prices": [
@@ -664,6 +739,116 @@
       "quantity": 135,
       "unit": "G",
       "updatedAt": 1798352576965,
+      "note": ""
+    },
+    {
+      "uuid": "467877c9-d6e8-44de-9207-4e3ee995ab6a",
+      "productUuid": "ad65aac3-7567-4fce-af19-172a001d5605",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 284.04,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798412652885,
+      "note": ""
+    },
+    {
+      "uuid": "3f1248cb-6d54-44f7-b74b-18f35e1bf431",
+      "productUuid": "1eb3240f-5ea7-43fc-b27b-090aa8ea1523",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 126,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798412682099,
+      "note": ""
+    },
+    {
+      "uuid": "5226182b-0d98-48cf-9369-cb9dc82df3bd",
+      "productUuid": "25bf6ced-965e-4d9a-88f6-65377cd39b36",
+      "storeUuid": "37c020a3-8416-4d30-a41e-9aa4b69ae869",
+      "rawPrice": 121.59,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798412716317,
+      "note": ""
+    },
+    {
+      "uuid": "dc4558a0-3577-4804-9dfc-7195b2a471d6",
+      "productUuid": "ad65aac3-7567-4fce-af19-172a001d5605",
+      "storeUuid": "e0e123d3-c004-4114-8330-a46f1e9df847",
+      "rawPrice": 291,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798416993619,
+      "note": ""
+    },
+    {
+      "uuid": "8dc92aa3-652e-4766-89d5-6c5b12ee717a",
+      "productUuid": "7f9c5d59-4517-4e04-9d4d-26088894de21",
+      "storeUuid": "5a811c41-cb10-4261-874d-bf961b7f5f52",
+      "rawPrice": 280,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417472586,
+      "note": ""
+    },
+    {
+      "uuid": "b2e080b3-9247-4bc5-94b0-9cd4ed755f13",
+      "productUuid": "e73dfaab-df6b-45fa-b032-26d3f3cfe7f0",
+      "storeUuid": "5a811c41-cb10-4261-874d-bf961b7f5f52",
+      "rawPrice": 250,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417501192,
+      "note": ""
+    },
+    {
+      "uuid": "ff4aad7c-83fb-4737-aab8-975ade2ebff8",
+      "productUuid": "608d5138-a804-4172-85bc-d53b836dd6dc",
+      "storeUuid": "5a811c41-cb10-4261-874d-bf961b7f5f52",
+      "rawPrice": 180,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417571638,
+      "note": ""
+    },
+    {
+      "uuid": "aa90e7fa-378e-4eda-9425-a28246d7c464",
+      "productUuid": "e73dfaab-df6b-45fa-b032-26d3f3cfe7f0",
+      "storeUuid": "1bf99130-26f4-41fb-bab4-d444ec528914",
+      "rawPrice": 300,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417763080,
+      "note": ""
+    },
+    {
+      "uuid": "80c27890-467a-4ca8-94f9-965ee88a7817",
+      "productUuid": "7f9c5d59-4517-4e04-9d4d-26088894de21",
+      "storeUuid": "228385b7-ad09-47d4-b88d-b0f30c489733",
+      "rawPrice": 330,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417859268,
+      "note": ""
+    },
+    {
+      "uuid": "2ab2c992-bbf3-4bee-99de-0100b93aed6f",
+      "productUuid": "7f9c5d59-4517-4e04-9d4d-26088894de21",
+      "storeUuid": "e029e93a-45ed-4d5d-a8cd-4ca1e62fc2bc",
+      "rawPrice": 390,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417913656,
+      "note": ""
+    },
+    {
+      "uuid": "50fc917c-800e-46e3-8530-4f90d9ab22cd",
+      "productUuid": "e73dfaab-df6b-45fa-b032-26d3f3cfe7f0",
+      "storeUuid": "e029e93a-45ed-4d5d-a8cd-4ca1e62fc2bc",
+      "rawPrice": 350,
+      "quantity": 1,
+      "unit": "KG",
+      "updatedAt": 1798417924376,
       "note": ""
     }
   ]
