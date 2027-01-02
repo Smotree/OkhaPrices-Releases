@@ -1,7 +1,7 @@
 {
   "format": "okha-prices-v1",
   "city": "Оха",
-  "exportedAt": 1798442832083,
+  "exportedAt": 1798859193605,
   "products": [
     {
       "uuid": "e62724d0-2cd2-461f-bb2d-6739322ed1f6",
@@ -384,6 +384,15 @@
       "proteinG": 2.9,
       "fatG": 15,
       "carbsG": 4.8
+    },
+    {
+      "uuid": "ab8f7e76-5de0-411a-837a-0897399b24f8",
+      "name": "Энергетик Red Bull",
+      "categoryGroup": "Другое",
+      "measureType": "VOLUME",
+      "canonicalAmount": 1000,
+      "canonicalLabel": "л",
+      "updatedAt": 1798850416725
     }
   ],
   "stores": [
@@ -871,6 +880,16 @@
       "quantity": 380,
       "unit": "G",
       "updatedAt": 1798425468480,
+      "note": ""
+    },
+    {
+      "uuid": "4ca46778-014a-4767-b36e-90f2828692d7",
+      "productUuid": "ab8f7e76-5de0-411a-837a-0897399b24f8",
+      "storeUuid": "da0ff680-a145-483e-9ebb-cdc02f014a48",
+      "rawPrice": 169.99,
+      "quantity": 250,
+      "unit": "L",
+      "updatedAt": 1798850416725,
       "note": ""
     }
   ]
